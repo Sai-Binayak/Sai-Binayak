@@ -7,7 +7,7 @@
 
  ### 🈴 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Sai-Binayak&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Sai-Binayak&theme=dark&hide_border=true)<br/>-->
+<!--![](https://streak-stats.demolab.com/?user=Sai-Binayak&theme=dark&hide_border=true)<br/>-->
 
 
 ### ⚙️ Languages and Tools:
