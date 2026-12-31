@@ -32,7 +32,9 @@
 <a href="https://www.instagram.com/existence_in_crisis/profilecard/?igsh=MTZieml3OXZzOTAxbQ=="><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/1024px-Instagram_icon.png" width="48px" height="48px"></a> 
 
 
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E88A8,50:3959A8,100:4B4BA8&height=120&section=footer" width="100%"/>
+</p>
 
 
 
