@@ -18,22 +18,39 @@
 ### 🎖️ Badges : 
 [![An image of @sai_binayak's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sai_binayak)](https://holopin.io/@sai_binayak)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sai-Binayak&theme=transparent&no-frame=false&no-bg=true&margin-w=4)
+<!-- ## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Sai-Binayak&theme=transparent&no-frame=false&no-bg=true&margin-w=4) -->
+
+### 🔥 GitHub Activity
+<div align="left">
+<img src="https://streak-stats.demolab.com?user=Sai-Binayak&theme=dark&hide_border=true&border_radius=12" width="50%"/>
+</div>
+
+<br>
+
+<div align="left">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sai-Binayak&theme=tokyo-night&hide_border=true&area=true" width="50%"/>
+</div>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 <br/>
-<br/>
 
 ### 🎭 Reach out to me:
-<a href="https://www.linkedin.com/in/sai-binayak-17b900255/"><img src="https://blog-assets.hootsuite.com/wp-content/uploads/2018/09/In-2C-54px-R.png" width="48px" height="48px"></a>
-<a href="https://github.com/Sai-Binayak"><img src="https://cdn.icon-icons.com/icons2/2351/PNG/512/logo_github_icon_143196.png" width="48px" height="48px"></a>
-<a href="https://www.instagram.com/existence_in_crisis/profilecard/?igsh=MTZieml3OXZzOTAxbQ=="><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/1024px-Instagram_icon.png" width="48px" height="48px"></a> 
+<p align="left">
 
+<a href="mailto:sai0binayak99@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E88A8,50:3959A8,100:4B4BA8&height=120&section=footer" width="100%"/>
+<a href="https://github.com/Sai-Binayak">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/sai-binayak-sb99/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
 </p>
 
 
