@@ -12,7 +12,7 @@
       @keyframes fall5 { 0%{transform:translateY(-30px);opacity:0} 10%{opacity:.9} 90%{opacity:.7} 100%{transform:translateY(270px);opacity:0} }
       .cursor { fill:#00ff41; animation:blink 1s step-end infinite; }
       .scanline { fill:none; stroke:#00ff4115; stroke-width:1; }
-      .mono { font-family:'Courier New',Courier,monospace; }
+      .mono { font-family:monospace; }
       .r1 { animation:fall1 2.4s linear infinite 0.0s; }
       .r2 { animation:fall2 3.1s linear infinite 0.3s; }
       .r3 { animation:fall3 2.7s linear infinite 0.7s; }
